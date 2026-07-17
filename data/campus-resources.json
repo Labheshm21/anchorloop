@@ -1,0 +1,58 @@
+[
+  {
+    "id": "center_for_well_being",
+    "name": "Center for Well-Being",
+    "category": "wellbeing",
+    "description": "Student support, counseling triage, wellness coaching, and non-emergency follow-up.",
+    "contact": "wellbeing@example.edu | 555-0101"
+  },
+  {
+    "id": "peer_support",
+    "name": "Peer Support Program",
+    "category": "wellbeing",
+    "description": "Trained student peer listeners for students who feel isolated, overwhelmed, or unsure who to talk to.",
+    "contact": "peers@example.edu | 555-0107"
+  },
+  {
+    "id": "academic_advising",
+    "name": "Academic Advising",
+    "category": "academic",
+    "description": "Course load planning, deadline strategy, withdrawal questions, and advisor referrals.",
+    "contact": "advising@example.edu | 555-0102"
+  },
+  {
+    "id": "tutoring",
+    "name": "Tutoring Center",
+    "category": "academic",
+    "description": "Subject tutoring, exam review sessions, study groups, and writing support.",
+    "contact": "tutoring@example.edu | 555-0103"
+  },
+  {
+    "id": "financial_assistance",
+    "name": "Student Financial Assistance",
+    "category": "financial",
+    "description": "Emergency grants, financial aid questions, billing guidance, and short-term aid referrals.",
+    "contact": "aid@example.edu | 555-0104"
+  },
+  {
+    "id": "disability_services",
+    "name": "Disability Services",
+    "category": "access",
+    "description": "Academic accommodations, accessibility planning, documentation support, and faculty notices.",
+    "contact": "access@example.edu | 555-0105"
+  },
+  {
+    "id": "food_assistance",
+    "name": "Campus Food Assistance",
+    "category": "basic needs",
+    "description": "Food pantry appointments, meal swipe support, SNAP navigation, and basic-needs referrals.",
+    "contact": "foodsupport@example.edu | 555-0106"
+  },
+  {
+    "id": "crisis_contacts",
+    "name": "Crisis Contacts",
+    "category": "urgent",
+    "description": "For immediate danger, call 911 or campus emergency services. For urgent mental health crisis support, call or text 988 in the United States.",
+    "contact": "Campus emergency: 555-0111 | 988 Suicide and Crisis Lifeline"
+  }
+]
